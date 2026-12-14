@@ -1,0 +1,88 @@
+/* Smooth scrolling when clicking nav links */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #000000;
+  background-color: #ffffff;
+  line-height: 1.5;
+  margin: 15px 25px;
+  max-width: 1100px;
+}
+
+/* Navigation links */
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin-right: 6px;
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+nav a:visited {
+  color: #551a8b;
+}
+
+/* Header & Avatar */
+h1 {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.subtitle {
+  margin: 10px 0 25px 0;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 3px solid #1a1a1a;
+  object-fit: cover;
+  margin: 10px 0 30px 25px;
+  background-color: #f4a261;
+}
+
+/* Sections */
+section {
+  margin-bottom: 25px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 18px 0 12px 0;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin: 16px 0 8px 0;
+}
+
+p {
+  margin: 10px 0;
+}
+
+/* Skills List */
+ul {
+  padding-left: 35px;
+  margin: 10px 0;
+}
+
+li {
+  margin-bottom: 2px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+}
